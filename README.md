@@ -10,7 +10,7 @@ brew install --cask ohurtadon/tap/portero
 
 This installs `Portero.app` into `/Applications` and links its command line tool, `portero`, into Homebrew's `bin` directory.
 
-Homebrew 7 refuses to load casks from a tap you have not trusted. If the install stops with `Refusing to load cask ... from untrusted tap`, run `brew trust ohurtadon/tap` and install again. Read the cask first if you want to: it is `Casks/portero.rb` in this repository.
+The first time, Homebrew 7 asks you to trust the cask: it prints `Do you want to proceed with the trust change? [y/n]`. Answer `y`. Without a terminal to ask on, such as in a script, it refuses with `Refusing to load cask ... from untrusted tap`; run `brew trust ohurtadon/tap` first. Read the cask before you answer if you want to: it is `Casks/portero.rb` in this repository.
 
 ## Uninstall
 
