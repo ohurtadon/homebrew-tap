@@ -2,8 +2,6 @@
 
 [Portero](https://github.com/ohurtadon/portero) is a macOS menu bar app that shows which dev servers listen on your ports, grouped by project. This repository is its [Homebrew](https://brew.sh) tap.
 
-> The tap is new: it holds no cask until the first Portero release is published.
-
 ## Install
 
 ```bash
@@ -12,7 +10,7 @@ brew install --cask ohurtadon/tap/portero
 
 This installs `Portero.app` into `/Applications` and links its command line tool, `portero`, into Homebrew's `bin` directory.
 
-Homebrew 7 can ask you to trust taps that are not official. If the install stops with a message about trust, run `brew trust --tap ohurtadon/tap` and install again. Read the cask first if you want to: it is `Casks/portero.rb` in this repository.
+Homebrew 7 refuses to load casks from a tap you have not trusted. If the install stops with `Refusing to load cask ... from untrusted tap`, run `brew trust ohurtadon/tap` and install again. Read the cask first if you want to: it is `Casks/portero.rb` in this repository.
 
 ## Uninstall
 
