@@ -1,6 +1,6 @@
 cask "portinel" do
-  version "0.2.0"
-  sha256 "6176f22679d49dcdc71dff98db1f29006c6db85af3183961210bf77556ca0a9d"
+  version "0.2.1"
+  sha256 "51ed4125552b24cc12ac63dfa226916dbed19c0daa32a3458438bfb0f93fc3ce"
 
   url "https://github.com/ohurtadon/portinel/releases/download/v#{version}/Portinel-#{version}.dmg"
   name "Portinel"
